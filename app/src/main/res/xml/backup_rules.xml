@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="sharedpref" path="iot_secure_session.xml" />
+    <exclude domain="sharedpref" path="iot_notifications.xml" />
+    <exclude domain="file" path="attachments/" />
+    <exclude domain="file" path="reports/" />
+</full-backup-content>

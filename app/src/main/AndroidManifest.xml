@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-feature
+        android:name="android.hardware.location.gps"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.location"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.sensor.accelerometer"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.sensor.compass"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.sensor.light"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.sensor.ambient_temperature"
+        android:required="false" />
+
+    <application
+        android:name="ua.kpi.IotLightingApp"
+        android:allowBackup="true"
+        android:enableOnBackInvokedCallback="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.IoTLightingSystem"
+        tools:targetApi="36">
+
+        <activity
+            android:name="ua.kpi.launcher.LauncherActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.IoTLightingSystem">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="ua.kpi.practical_example_1.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №1 - Hello IoT Lighting" />
+
+        <activity
+            android:name="ua.kpi.practical_example_2.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №2 - Розрахунок енергоспоживання" />
+
+        <activity
+            android:name="ua.kpi.practical_example_3.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №3 - Панель керування освітленням" />
+
+        <activity
+            android:name="ua.kpi.practical_example_4.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №4 - Вхід у систему" />
+
+        <activity
+            android:name="ua.kpi.practical_example_5.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №5 - Меню та навігація" />
+
+        <activity
+            android:name="ua.kpi.practical_example_6.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №6 - Форми та валідація" />
+
+        <activity
+            android:name="ua.kpi.practical_example_7.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №7 - MVVM" />
+
+        <activity
+            android:name="ua.kpi.practical_example_8.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №8 - Room і повна система" />
+
+        <activity
+            android:name="ua.kpi.practical_example_9.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №9 - Repository і Data Source" />
+
+        <activity
+            android:name="ua.kpi.practical_example_10.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №10 - REST API, Retrofit, Gson" />
+
+        <activity
+            android:name="ua.kpi.practical_example_11.basics.ComposeBasicsActivity"
+            android:exported="false"
+            android:label="Додатково - Основи Jetpack Compose" />
+
+        <activity
+            android:name="ua.kpi.practical_example_11.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №11 - JWT-автентифікація" />
+
+        <activity
+            android:name="ua.kpi.practical_example_12.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №12 - Помилки мережі" />
+
+        <activity
+            android:name="ua.kpi.practical_example_13.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №13 - Flow і Coroutines" />
+
+        <activity
+            android:name="ua.kpi.practical_example_14.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №14 - LazyColumn і карта станцій" />
+
+        <activity
+            android:name="ua.kpi.practical_example_15.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №15 - Пошук, фільтри, сортування" />
+
+        <activity
+            android:name="ua.kpi.practical_example_16.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №16 - GPS і карти" />
+
+        <activity
+            android:name="ua.kpi.practical_example_17.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №17 - Датчики" />
+
+        <activity
+            android:name="ua.kpi.practical_example_18.MainActivity"
+            android:exported="false"
+            android:launchMode="singleTop"
+            android:label="ПЗ №18 - Сповіщення" />
+
+        <activity
+            android:name="ua.kpi.practical_example_19.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №19 - Графіки й діаграми" />
+
+        <activity
+            android:name="ua.kpi.practical_example_20.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №20 - Компоненти для датчиків" />
+
+        <activity
+            android:name="ua.kpi.practical_example_21.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №21 - Анімація та динамічна візуалізація" />
+
+        <activity
+            android:name="ua.kpi.practical_example_22.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №22 - CSV і JSON" />
+
+        <activity
+            android:name="ua.kpi.practical_example_23.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №23 - Фото та документи" />
+
+        <activity
+            android:name="ua.kpi.practical_example_24.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №24 - PDF-звіти" />
+
+        <activity
+            android:name="ua.kpi.practical_example_25.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №25 - Тестування" />
+
+        <activity
+            android:name="ua.kpi.practical_example_26.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №26 - Моніторинг ресурсів" />
+
+        <activity
+            android:name="ua.kpi.practical_example_27.MainActivity"
+            android:exported="false"
+            android:label="ПЗ №27 - Реліз і презентація" />
+
+        <receiver
+            android:name="ua.kpi.notifications.NotificationActionReceiver"
+            android:exported="false" />
+
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+</manifest>

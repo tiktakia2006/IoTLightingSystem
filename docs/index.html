@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Система освітлення з IoT: Android-застосунок</title>
+  <meta name="description" content="Android-застосунок на Kotlin і Jetpack Compose для моніторингу та керування станціями вуличного освітлення: карта, датчики, звіти, CSV і JSON.">
+  <meta property="og:title" content="Система освітлення з IoT">
+  <meta property="og:description" content="Моніторинг і керування вуличним освітленням з телефону.">
+  <meta property="og:image" content="store/feature_graphic_1024x500.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <img src="store/icon_512.png" alt="Іконка застосунку: жовта лампа на синьому тлі" width="120" height="120">
+      <div>
+        <h1>Система освітлення з IoT</h1>
+        <p>Android-застосунок для моніторингу та керування станціями вуличного освітлення. Побудований на Kotlin і Jetpack Compose в межах 27 практичних занять.</p>
+        <a class="button" href="privacy.html">Політика конфіденційності</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>Що вміє застосунок</h2>
+      <div class="grid">
+        <div class="card"><h3>Керування світильниками</h3><p>Вмикання, яскравість, режими «День», «Вечір», «Ніч» і автоматичний режим за датчиком світла.</p></div>
+        <div class="card"><h3>Станції на карті</h3><p>Власна карта на плитках OpenStreetMap, пошук, фільтри, сортування та найближча станція за GPS.</p></div>
+        <div class="card"><h3>Датчики й графіки</h3><p>Освітленість, температура, напруга й струм, графіки енергоспоживання та власні вимірювачі.</p></div>
+        <div class="card"><h3>Сповіщення</h3><p>Локальні сповіщення про аварії, нагадування й симульовані push за темами.</p></div>
+        <div class="card"><h3>Дані й звіти</h3><p>Імпорт та експорт CSV і JSON, фото й документи станцій, PDF-звіти про енергію та стан мережі.</p></div>
+        <div class="card"><h3>Якість</h3><p>Самоперевірка на пристрої, моніторинг ресурсів, перевірка готовності до релізу.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Практичні роботи</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Робота</th><th>Заняття</th><th>Тема</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>1-4</td><td>Android Studio, Kotlin, Compose, екрани входу та реєстрації</td></tr>
+            <tr><td>2</td><td>5-8</td><td>Навігація, форми й валідація, MVVM, Room</td></tr>
+            <tr><td>3</td><td>9-12</td><td>Repository, Retrofit і Gson, JWT, обробка мережевих помилок</td></tr>
+            <tr><td>4</td><td>13-16</td><td>Flow і Coroutines, списки, пошук і сортування, GPS та карти</td></tr>
+            <tr><td>5</td><td>17-20</td><td>Датчики, сповіщення, графіки, власні компоненти</td></tr>
+            <tr><td>6</td><td>21-27</td><td>Анімації, CSV і JSON, фото й документи, PDF, тестування, моніторинг ресурсів, реліз</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Технології</h2>
+      <p>Kotlin, Jetpack Compose і Material 3, MVVM зі StateFlow, Coroutines і Flow, Room, Retrofit і Gson, WorkManager, Fused Location, MPAndroidChart, Android Keystore для токенів сесії.</p>
+    </section>
+
+    <section>
+      <h2>Важливо знати</h2>
+      <p class="note">Це навчальний проєкт. Сервер, JWT та push-повідомлення працюють усередині застосунку, а телеметрія станцій імітована. Реальні показники дає лише сам телефон: батарея, світло, температура повітря. Підключення справжніх контролерів потребує окремого транспортного шару, наприклад MQTT.</p>
+    </section>
+
+    <section>
+      <h2>Збірка</h2>
+      <p>Потрібні JDK 17, Android Studio і Android SDK 36. Мінімальна версія Android: 8.0 (API 26). Команди збірки й підпису описано в README репозиторію.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Автор: Провальський Тарас, ТВ-31. Ліцензія MIT. Карта: дані © OpenStreetMap contributors, <a href="https://www.openstreetmap.org/copyright">умови використання</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>
